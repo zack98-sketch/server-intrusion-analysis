@@ -1,0 +1,56 @@
+2026-04-12T11:20:02.703926+00:00 ampere-arm sshd[110054]: Failed password for root from 195.178.110.15 port 31406 ssh2
+2026-04-12T11:20:06.270094+00:00 ampere-arm sshd[110054]: Failed password for root from 195.178.110.15 port 31406 ssh2
+2026-04-12T11:20:08.130041+00:00 ampere-arm sshd[110054]: Connection reset by authenticating user root 195.178.110.15 port 31406 [preauth]
+2026-04-12T11:20:08.130176+00:00 ampere-arm sshd[110054]: PAM 4 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=195.178.110.15  user=root
+2026-04-12T11:20:08.130217+00:00 ampere-arm sshd[110054]: PAM service(sshd) ignoring max retries; 5 > 3
+2026-04-12T11:21:36.945395+00:00 ampere-arm sshd[110191]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=2.57.122.199  user=root
+2026-04-12T11:21:39.346453+00:00 ampere-arm sshd[110191]: Failed password for root from 2.57.122.199 port 5496 ssh2
+2026-04-12T11:21:43.286758+00:00 ampere-arm sshd[110191]: Failed password for root from 2.57.122.199 port 5496 ssh2
+2026-04-12T11:21:47.026774+00:00 ampere-arm sshd[110191]: Failed password for root from 2.57.122.199 port 5496 ssh2
+2026-04-12T11:21:49.125424+00:00 ampere-arm sshd[110191]: Accepted password for root from 2.57.122.199 port 5496 ssh2
+2026-04-12T11:21:49.126561+00:00 ampere-arm sshd[110191]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-04-12T11:21:49.130383+00:00 ampere-arm systemd-logind[1157]: New session 874 of user root.
+2026-04-12T11:21:49.486454+00:00 ampere-arm sshd[110191]: pam_unix(sshd:session): session closed for user root
+2026-04-12T11:21:49.489114+00:00 ampere-arm systemd-logind[1157]: Session 874 logged out. Waiting for processes to exit.
+2026-04-12T11:21:49.489881+00:00 ampere-arm systemd-logind[1157]: Removed session 874.
+2026-04-12T11:21:56.803766+00:00 ampere-arm sshd[110319]: Accepted password for root from 132.243.164.113 port 53382 ssh2
+2026-04-12T11:21:56.804895+00:00 ampere-arm sshd[110319]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-04-12T11:21:56.808111+00:00 ampere-arm systemd-logind[1157]: New session 875 of user root.
+2026-04-12T11:22:03.652326+00:00 ampere-arm sshd[110785]: error: lastlog_get_entry: Error reading from /var/log/lastlog: Expecting 296, got 1
+2026-04-12T11:22:03.830273+00:00 ampere-arm sshd[110319]: Received disconnect from 132.243.164.113 port 53382:11: 
+2026-04-12T11:22:03.830397+00:00 ampere-arm sshd[110319]: Disconnected from user root 132.243.164.113 port 53382
+2026-04-12T11:22:03.830441+00:00 ampere-arm sshd[110319]: pam_unix(sshd:session): session closed for user root
+2026-04-12T11:22:03.833471+00:00 ampere-arm systemd-logind[1157]: Session 875 logged out. Waiting for processes to exit.
+2026-04-12T11:22:41.778517+00:00 ampere-arm sshd[110988]: Invalid user AdminGPON from 45.148.10.121 port 43784
+2026-04-12T11:22:41.910175+00:00 ampere-arm sshd[110988]: pam_unix(sshd:auth): check pass; user unknown
+2026-04-12T11:22:41.910271+00:00 ampere-arm sshd[110988]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=45.148.10.121 
+2026-04-12T11:22:44.568324+00:00 ampere-arm sshd[110988]: Failed password for invalid user AdminGPON from 45.148.10.121 port 43784 ssh2
+2026-04-12T11:22:44.705420+00:00 ampere-arm sshd[110988]: Connection closed by invalid user AdminGPON 45.148.10.121 port 43784 [preauth]
+2026-04-12T11:23:13.011696+00:00 ampere-arm sudo: snap_daemon : PWD=/var/snap/oracle-cloud-agent/114 ; USER=root ; COMMAND=/bin/systemctl is-active unified-monitoring-agent.service
+2026-04-12T11:23:13.011929+00:00 ampere-arm sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=584788)
+2026-04-12T11:23:13.017524+00:00 ampere-arm sudo: pam_unix(sudo:session): session closed for user root
+2026-04-12T11:23:13.023684+00:00 ampere-arm sudo: snap_daemon : PWD=/var/snap/oracle-cloud-agent/114 ; USER=root ; COMMAND=/bin/systemctl is-active unified-monitoring-agent_config_downloader.timer
+2026-04-12T11:23:13.024196+00:00 ampere-arm sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=584788)
+2026-04-12T11:23:13.028586+00:00 ampere-arm sudo: pam_unix(sudo:session): session closed for user root
+2026-04-12T11:24:01.048533+00:00 ampere-arm CRON[111413]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-04-12T11:24:01.055525+00:00 ampere-arm CRON[111413]: pam_unix(cron:session): session closed for user root
+2026-04-12T11:24:42.286372+00:00 ampere-arm sshd[111646]: banner exchange: Connection from 64.62.197.197 port 42490: invalid format
+2026-04-12T11:25:01.058940+00:00 ampere-arm CRON[111750]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-04-12T11:25:01.061385+00:00 ampere-arm CRON[111750]: pam_unix(cron:session): session closed for user root
+2026-04-12T11:25:15.247823+00:00 ampere-arm sudo: snap_daemon : PWD=/var/snap/oracle-cloud-agent/114 ; USER=root ; COMMAND=/bin/systemctl cat unified-monitoring-agent.service
+2026-04-12T11:25:15.248269+00:00 ampere-arm sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=584788)
+2026-04-12T11:25:15.254306+00:00 ampere-arm sudo: pam_unix(sudo:session): session closed for user root
+2026-04-12T11:25:15.260117+00:00 ampere-arm sudo: snap_daemon : PWD=/var/snap/oracle-cloud-agent/114 ; USER=root ; COMMAND=/bin/systemctl cat unified-monitoring-agent.service
+2026-04-12T11:25:15.260597+00:00 ampere-arm sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=584788)
+2026-04-12T11:25:15.265526+00:00 ampere-arm sudo: pam_unix(sudo:session): session closed for user root
+2026-04-12T11:25:15.271762+00:00 ampere-arm sudo: snap_daemon : PWD=/var/snap/oracle-cloud-agent/114 ; USER=root ; COMMAND=/bin/systemctl is-active unified-monitoring-agent.service
+2026-04-12T11:25:15.272068+00:00 ampere-arm sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=584788)
+2026-04-12T11:25:15.276856+00:00 ampere-arm sudo: pam_unix(sudo:session): session closed for user root
+2026-04-12T11:25:15.282757+00:00 ampere-arm sudo: snap_daemon : PWD=/var/snap/oracle-cloud-agent/114 ; USER=root ; COMMAND=/bin/systemctl is-active unified-monitoring-agent_config_downloader.timer
+2026-04-12T11:25:15.283244+00:00 ampere-arm sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=584788)
+2026-04-12T11:25:15.287688+00:00 ampere-arm sudo: pam_unix(sudo:session): session closed for user root
+2026-04-12T11:27:01.064203+00:00 ampere-arm CRON[112389]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-04-12T11:27:01.070284+00:00 ampere-arm CRON[112389]: pam_unix(cron:session): session closed for user root
+2026-04-18T04:57:48.574182+00:00 ampere-arm sudo:   ubuntu : PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep 2026-04-12T11:2 /var/log/auth.log
+2026-04-18T04:58:05.909764+00:00 ampere-arm sudo:   ubuntu : PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep 2026-04-12T11:21 /var/log/auth.log
+2026-04-18T05:16:49.762311+00:00 ampere-arm sudo:   ubuntu : PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep 2026-04-12T11:2 /var/log/auth.log

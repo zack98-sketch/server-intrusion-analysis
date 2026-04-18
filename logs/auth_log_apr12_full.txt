@@ -1,0 +1,2 @@
+2026-04-18T04:56:36.728331+00:00 ampere-arm sudo:   ubuntu : PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep 'Apr 12' /var/log/auth.log
+2026-04-18T05:18:31.565193+00:00 ampere-arm sudo:   ubuntu : PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/grep 'Apr 12' /var/log/auth.log
